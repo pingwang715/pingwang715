@@ -12,8 +12,11 @@
 -->
 ## 👩🏻 About me 
 🥨 I'm Ping, a software engineer based in Munich, Germany.  
+
 🥐 I studied and worked in France before moving to Germany.
-👩🏻‍💻 I've taken online coding courses on Python and Web Development since 2023. I attended the AI Software Development bootcamp at Le Wagon. (#2158)
+
+👩🏻‍💻 I've taken online coding courses on Python and Web Development since 2023. I attended the AI Software Development bootcamp at Le Wagon. (batch #2158)
+
 📧 reachable at pingwang715@gmail.com
 
 ## 🛠️ Languages & Tools
