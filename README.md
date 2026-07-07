@@ -15,7 +15,7 @@
 
 🥐 I studied and worked in France before moving to Germany.
 
-👩🏻‍💻 I've taken online coding courses on Python and Web Development since 2023. I attended the AI Software Development bootcamp at Le Wagon. (batch #2158)
+👩🏻‍💻 I attended the AI Software Development bootcamp (batch #2158) at Le Wagon in 2025 after taking online courses on Python and Web Development since 2023.
 
 📧 reachable at pingwang715@gmail.com
 
